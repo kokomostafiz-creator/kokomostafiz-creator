@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm otoya911
 
-<!--
-**kokomostafiz-creator/kokomostafiz-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Flutter Developer | Dart Enthusiast
 
-Here are some ideas to get you started:
+I build mobile experiences with Flutter and Dart, with a focus on clean, practical apps. I’m currently developing projects around Quran reading and interactive manga.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*أطوّر تطبيقات موبايل باستخدام Flutter وDart، وأعمل حاليًا على مشاريع للقرآن الكريم والمانجا التفاعلية.*
+
+## What I work with
+
+- **Mobile:** Flutter, Dart
+- **Backend and services:** Firebase
+- **Interests:** Mobile app development, thoughtful user experiences, and learning by building
+
+## Featured projects
+
+| Project | About |
+| --- | --- |
+| [Quran App](https://github.com/kokomostafiz-creator/app-qran-) | An early-stage Flutter project exploring Quran reading, daily routines, and optional Firebase sync. |
+| [Shado App](https://github.com/kokomostafiz-creator/shado-app) | An interactive manga-reader project. |
+| [Manga Source Catalog](https://github.com/kokomostafiz-creator/manga-source-catalog) | A supporting HTTPS catalog project for the MangaReader app. |
+
+## Connect
+
+Feel free to explore my repositories or reach out through [GitHub](https://github.com/kokomostafiz-creator).
